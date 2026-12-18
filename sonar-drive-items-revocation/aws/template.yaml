@@ -24,7 +24,7 @@ Resources:
     Properties:
       InlineCode: "exports.handler = async () => ({ statusCode: 503, body: 'The code is not uploaded yet. Rerun the deploy script.' });"
       Handler: index.handler
-      Runtime: nodejs22.x
+      Runtime: nodejs26.x
       Architectures: [arm64]
       MemorySize: 256
       # Google and Microsoft token exchanges plus the delete call; the 3 s default is too tight on a cold start.
