@@ -1,6 +1,6 @@
 # Deploy on AWS
 
-The receiver runs as one Lambda function (Node.js 22, arm64) behind an HTTP API in your own AWS account. It stays within the free tier for normal revocation volumes. The Riot signing secret and the Google or Microsoft credentials live in Parameter Store as encrypted parameters, never in the template or in environment variables.
+The receiver runs as one Lambda function (Node.js 26, arm64) behind an HTTP API in your own AWS account. It stays within the free tier for normal revocation volumes. The Riot signing secret and the Google or Microsoft credentials live in Parameter Store as encrypted parameters, never in the template or in environment variables.
 
 One script does the whole setup. It walks you through four steps, and you can stop and rerun it at any time: it picks up where it left off.
 
